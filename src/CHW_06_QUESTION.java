@@ -32,7 +32,7 @@ public class CHW_06_QUESTION {
         System.out.println("Enter Third Number:");
          int z = ag.nextInt();
 
-         int Sum = a+b+c;
+         int Sum = x+y+z;
         System.out.println("Sum of all three Numbers");
          System.out.println(Sum);
 
@@ -45,10 +45,10 @@ public class CHW_06_QUESTION {
         int L = AG.nextInt();
         System.out.println("Enter marks of subject 3:");
         int G = AG.nextInt();
-        System.out.println("Sum of all marks");
-        System.out.println(sum);
-        double CGPA = (sum/300.0)*100;
-        System.out.println("Total CGPA:"+CGPA);
+        int total = A+L+G;
+        System.out.println(total);
+        double CGPA = total/30.0;
+        System.out.println("Total CGPA: "+CGPA);
 
         //Write a java program which asks the user to enter his/her name and greets them with "Hello<name>,have a good day"text
 
@@ -56,7 +56,7 @@ public class CHW_06_QUESTION {
         Scanner ALG = new Scanner(System.in);
         System.out.println("Enter Your Name:");
         String name = ALG.nextLine();
-        System.out.println("Hello"+name+",Have a good day...");
+        System.out.println("Hello "+name+", Have a good day...");
 
         //Write a java program to convert kilometers to miles
         System.out.println ("Taking input from user!");
@@ -67,6 +67,10 @@ public class CHW_06_QUESTION {
         System.out.println("Miles:"+miles);
 
         //WRITE A JAVA PROGRAM TO DETECT WHETHER A NUMBER ENTERED BY THE USER IS INTEGER OR NOT
+        System.out.println ("Taking input from user!");
+        Scanner adig= new Scanner(System.in);
+        System.out.println("Enter number:");
+        System.out.println(adig.hasNextInt());
 
 
 
