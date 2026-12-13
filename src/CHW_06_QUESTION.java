@@ -72,6 +72,8 @@ public class CHW_06_QUESTION {
         System.out.println("Enter number:");
         System.out.println(adig.hasNextInt());
 
+// q1
+       
 
 
 
