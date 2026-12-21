@@ -1,7 +1,6 @@
-import javax.print.DocFlavor;
 import java.util.Scanner;
 
-public class CHW_06_QUESTION {
+public class Day_3 {
     static void main() {
         System.out.println ("Taking input from user!");
         Scanner sc = new Scanner(System.in);

@@ -1,6 +1,5 @@
-import java.sql.SQLOutput;
 import java.util.Scanner;
-public class CHW_05_takinginput {
+public class Day_2 {
     static void main() {
         System.out.println ("Taking input from user!");
         Scanner sc = new Scanner(System.in);

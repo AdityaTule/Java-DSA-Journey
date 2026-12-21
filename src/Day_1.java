@@ -1,4 +1,4 @@
-public class CWH_04_literals {
+public class Day_1 {
     static void main() {
         byte age = 21;
         int age2 = 20;
