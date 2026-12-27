@@ -1,8 +1,8 @@
 
 import java.util.Scanner;
 
-public class Day_15 {
-    public static void main(String[] args) {
+//public class Day_15 {
+//    public static void main(String[] args) {
         // Question No. 3
         /*);Scanner sc = new Scanner(System.in);
 
@@ -46,16 +46,16 @@ public class Day_15 {
 
          */
         //Question no.6
-        /*Scanner sc = new Scanner(System.in);
-        String website = sc.next();
-        if (website.endsWith(".org")){
-            System.out.println("This is an organization website");
-        }
-        else if (website.endsWith(".com")) {
-            System.out.println("This is an Commercial website");
-        }
-        else if (website.endsWith(".in")){
-            System.out.println("This is  an Indian website");
-        }
-    }
-}
+//        Scanner sc = new Scanner(System.in);
+//        String website = sc.next();
+//        if (website.endsWith(".org")){
+//            System.out.println("This is an organization website");
+//        }
+//        else if (website.endsWith(".com")) {
+//            System.out.println("This is an Commercial website");
+//        }
+//        else if (website.endsWith(".in")){
+//            System.out.println("This is  an Indian website");
+//        }
+//    }
+//}
