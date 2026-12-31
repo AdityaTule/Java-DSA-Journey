@@ -6,10 +6,10 @@ public class Day_20 {
 //            a++;
 //        }
 
-        int G = 0;
+        int G = 10;
         do {
             System.out.println(G);
             G++;
-        } while (G < 5);
+        } while (G < 50);
     }
 }
