@@ -1,10 +1,13 @@
 public class Day_19 {
     static void main() {
-        int i = 1;
-        while (i<=75){
+        int i = 100;
+        while (i <= 200) {
             System.out.println(i);
             i++;
+
+            // System.out.println("END OF The LOOP");
+            //while (true){
+            //  System.out.println("I");
         }
-        System.out.println("END OF The LOOP");
     }
 }
